@@ -1,0 +1,134 @@
+/* Styles communs */
+:root {
+    --bg-color: #0a0f2c;
+    --text-color: white;
+    --btn-bg: #ffc107;
+    --btn-hover: #ffdb58;
+    --shadow: rgba(255, 193, 7, 0.3);
+  }
+  
+  body.light-mode {
+    --bg-color: #ffffff;
+    --text-color: #0a0f2c;
+    --btn-bg: #0a0f2c;
+    --btn-hover: #333333;
+    --shadow: rgba(0, 0, 0, 0.2);
+  }
+  
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: background 0.5s, color 0.5s;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .menu button {
+    background: var(--btn-bg);
+    color: var(--text-color);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .menu button:hover {
+    background: var(--btn-hover);
+  }
+  
+  .slider-wrapper {
+    width: 100vw;
+    max-width: 1000px;
+  }
+  
+  .slider-container {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    overflow: hidden;
+    border-radius: 2rem;
+    box-shadow: 0 0 20px var(--shadow);
+    background-color: #00000010;
+  }
+  
+  .slider-container.hidden {
+    display: none;
+  }
+  
+  .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: all 1.5s ease-in-out;
+    transform: scale(1);
+  }
+  
+  .slide.active {
+    opacity: 1;
+    z-index: 1;
+  }
+  
+  /* Effets professionnels */
+  .fade {
+    animation: fade 1.5s ease-in-out;
+  }
+  
+  .zoom {
+    animation: zoom 1.5s ease-in-out;
+  }
+  
+  .kenburns {
+    animation: kenburns 8s ease-in-out infinite alternate;
+  }
+  
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes zoom {
+    from { transform: scale(1.1); }
+    to { transform: scale(1); }
+  }
+  
+  @keyframes kenburns {
+    from {
+      transform: scale(1.1) translate(0, 0);
+    }
+    to {
+      transform: scale(1) translate(-10px, -10px);
+    }
+  }
+  
+  /* Mode clair / sombre toggle bouton */
+  .toggle-theme {
+    margin-top: 1rem;
+    background: transparent;
+    border: 2px solid var(--btn-bg);
+    color: var(--btn-bg);
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .toggle-theme:hover {
+    background: var(--btn-bg);
+    color: var(--text-color);
+  }
+  

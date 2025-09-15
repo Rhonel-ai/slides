@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Slider Multi-effets avec Menus</title>
+        <link rel="stylesheet" href="slides.css">
+    </head>
+    <body>
+        <div class="menu">
+            <button onclick="toggleMenu('nature')">Nature</button>
+            <button onclick="toggleMenu('tech')">Technologie</button>
+            <button onclick="toggleMenu('art')">Art</button>
+            <button onclick="toggleMenu('ville')">Ville</button>
+            <button class="toggle-theme" onclick="toggleTheme()">Changer de thème</button>
+        </div>
+
+
+        <div class="slider-wrapper">
+            
+            <div id="default-slider" class="slider-container">
+            <div class="slide fade" style="background-image: url('images/nature/th-7.jpeg')"></div>
+            <div class="slide zoom" style="background-image: url('images/tech/t1.jpg')"></div>
+            <div class="slide kenburns" style="background-image: url('images/ville/banner4.jpg')"></div>
+            </div>
+
+            <div id="nature" class="slider-container hidden">
+            <div class="slide fade" style="background-image: url('images/nature/az.jpg')"></div>
+            <div class="slide zoom" style="background-image: url('images/nature/th(5).jpg')"></div>
+            <div class="slide kenburns" style="background-image: url('images/nature/th-1.jpeg')"></div>
+            <div class="slide fade" style="background-image: url('images/nature/th-6.jpeg')"></div>
+            <div class="slide zoom" style="background-image: url('images/nature/th-7.jpeg')"></div>
+            <div class="slide kenburns" style="background-image: url('images/nature/th-8.jpeg')"></div>
+            </div>
+
+            <div id="tech" class="slider-container hidden">
+            <div class="slide kenburns" style="background-image: url('images/tech/t1.jpg')"></div>
+            <div class="slide fade" style="background-image: url('images/tech/t2.jpg')"></div>
+            <div class="slide zoom" style="background-image: url('images/tech/t3.jpg')"></div>
+            <div class="slide fade" style="background-image: url('images/tech/t4.jpg')"></div>
+            </div>
+
+            <div id="art" class="slider-container hidden">
+            <div class="slide kenburns" style="background-image: url('images/nature/a.jpeg')"></div>
+            <div class="slide fade" style="background-image: url('images/art/b.webp')"></div>
+            <div class="slide zoom" style="background-image: url('images/art/c.jpeg')"></div>
+            <div class="slide fade" style="background-image: url('images/art/d.jpeg')"></div>
+            <div class="slide zoom" style="background-image: url('images/art/télécharger.jpeg')"></div>
+            <div class="slide kenburns" style="background-image: url('images/art/th_1.jpeg')"></div>
+            <div class="slide fade" style="background-image: url('images/art/th_2.jpeg')"></div>
+            </div>
+
+            <div id="ville" class="slider-container hidden">
+            <div class="slide zoom" style="background-image: url('images/ville/banner.jpg')"></div>
+            <div class="slide kenburns" style="background-image: url('images/ville/banner2.jpg')"></div>
+            <div class="slide fade" style="background-image: url('images/ville/banner3.jpg')"></div>
+            <div class="slide zoom" style="background-image: url('images/ville/banner4.jpg')"></div>
+            <div class="slide kenburns" style="background-image: url('images/ville/bn.jpg')"></div>
+            <div class="slide fade" style="background-image: url('images/ville/télécharger.jpg')"></div>
+            </div>
+        </div>
+
+        <script src="slides.js"></script>
+
+    </body>
+</html>
